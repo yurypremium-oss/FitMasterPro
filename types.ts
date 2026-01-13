@@ -32,6 +32,7 @@ export interface StudentProfile {
   name: string;
   username: string;
   password: string;
+  phone?: string;
   level: 'Beginner' | 'Intermediate' | 'Advanced';
   goal: string;
   weeklySchedule: DayWorkout[];

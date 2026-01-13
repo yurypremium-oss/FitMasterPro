@@ -86,6 +86,7 @@ export const MOCK_STUDENTS: StudentProfile[] = [
     name: 'João Silva',
     username: 'joao',
     password: '123',
+    phone: '11999999999',
     level: 'Intermediate',
     goal: 'Hipertrofia',
     weeklySchedule: [
