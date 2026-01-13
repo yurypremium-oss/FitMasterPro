@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FitMaster Pro - Personal Trainer Companion",
+  "description": "A high-performance training management application for personal trainers and students. Organize workouts by muscle groups, track sets and reps, view exercise demonstrations, and consult an AI coach for personalized advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
